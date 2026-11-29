@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameMaker 25 | Emily Munroe</title>
+<meta name="description" content="Minigames, prefabs, a card game template and a live wallpaper made during an internship at YoYo Games.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><strong>Emily Munroe</strong><span>Game Programmer / Designer</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Portfolio</a></li>
+        <li><a href="gamemaker.html" aria-current="page">GameMaker25</a></li>
+        <li><a href="blackandwhite.html">Black and White</a></li>
+        <li><a href="ttrpg.html">TTRPG</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+  <figure class="hero-shot"><img src="images/gm25-hero.webp" alt="Key art for the GameMaker 25th Anniversary game" width="1280" height="720"></figure>
+
+  <h1>GameMaker 25</h1>
+  <p class="lede"><strong>That character dreaming of toast is me!</strong> This was a large project I worked on over the summer during my internship at YoYo Games. For it, I made all of the minigames for its game systems. Yes, <em>all</em> of them!</p>
+  <a class="store-link" href="https://store.steampowered.com/app/3219220/GameMaker_25th_Anniversary/" rel="noopener">
+    <img src="images/steam-icon.png" alt="" width="28" height="28">Get it on Steam. It's free!
+  </a>
+  <div class="shots">
+    <img src="images/gm25-shot-1.jpg" alt="Screenshot from GameMaker 25th Anniversary">
+    <img src="images/gm25-shot-2.jpg" alt="Screenshot from GameMaker 25th Anniversary">
+  </div>
+
+  <section class="section" aria-labelledby="making">
+    <div>
+      <h2 id="making">Making GM25</h2>
+      <p>I worked closely with the designers and a senior programmer to integrate the minigames into the overall game using a robust system built on shaders and surfaces.</p>
+      <p>We used Jira for project management and GitHub for sharing and merging code.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="prefabs">
+    <div>
+      <h2 id="prefabs">Prefab system</h2>
+      <p>I was initially hired to work on prefabs for GameMaker's upcoming prefab system. My work was produced quickly and at a high enough quality that I was invited to join the GM25 team.</p>
+      <p>Each prefab bundle is a large set of independently usable objects that can be plugged into any project, and together they make up a larger game system. They include entire music prefabs, where I coded the stems for the albums, race cars with full collision systems, aircraft affected by drag, and many more.</p>
+      <p>In three months I made over 25 prefabs, then joined the GM25 development team for the remaining month of my internship. The game released shortly after.</p>
+    </div>
+    <div class="media">
+      <img src="images/prefab-ui.gif" alt="Animated UI button prefab" style="max-height:420px;width:auto">
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cards">
+    <div>
+      <h2 id="cards">Card game template</h2>
+      <p>After creating dozens of templates, I was tasked with the template for the front page of the GameMaker engine: a card game template. Anyone starting a project in GameMaker can use a template as a working base for their own game.</p>
+      <p>You can download and read all the code I wrote by starting a new project in GameMaker and choosing the Card Game Template option.</p>
+      <p>The code snippet shown is a universal function for moving a stack of cards from one pile to another.</p>
+    </div>
+    <div class="media">
+      <img src="images/card-template.png" alt="Card game template screenshot" width="292" height="270">
+      <img src="images/card-code.png" alt="Code snippet: function that transfers a stack of cards between piles" width="284" height="241">
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="wallpaper">
+    <div>
+      <h2 id="wallpaper">Live wallpaper</h2>
+      <p>I also made a live wallpaper for the Opera GX store. It reads live metrics from the user's PC, such as CPU and GPU use or audio, and changes the intensity of the scenery or adds new effects.</p>
+      <a class="store-link alt" href="https://store.gx.me/mods/0kdu36/dragon-mountain/" rel="noopener">
+        <img src="images/operagx-icon.png" alt="" width="28" height="28">Get it on the Opera GX store
+      </a>
+      <p style="margin-top:1rem;font-size:.95rem;color:var(--ink-soft)">Only available in the Opera GX browser.</p>
+    </div>
+    <div class="media">
+      <img src="images/dragon-mountain.png" alt="Dragon Mountain live wallpaper" width="516" height="270">
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2025 Emily Munroe</span>
+    <a href="https://www.linkedin.com/in/emily-munroe-9b3235315/" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      Find me on LinkedIn
+    </a>
+  </div>
+</footer>
+</body>
+</html>
